@@ -1,18 +1,9 @@
-%-------------------------
-% Resume in Latex
-% Author : Jake Gutierrez
-% Based off of: https://github.com/sb2nov/resume
-% License : MIT
-%------------------------
-
-\documentclass[letterpaper,11pt]{article}
-
+% Resume template based on Jake Gutierrez / sb2nov/resume (MIT)
+\documentclass[letterpaper,10pt]{article}
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
-\usepackage{marvosym}
 \usepackage[usenames,dvipsnames]{color}
-\usepackage{verbatim}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
 \usepackage{fancyhdr}
@@ -21,203 +12,148 @@
 \usepackage{iftex}
 \ifPDFTeX
   \input{glyphtounicode}
+  \pdfgentounicode=1
 \fi
 
-
-%----------FONT OPTIONS----------
-% sans-serif
-% \usepackage[sfdefault]{FiraSans}
-% \usepackage[sfdefault]{roboto}
-% \usepackage[sfdefault]{noto-sans}
-% \usepackage[default]{sourcesanspro}
-
-% serif
-% \usepackage{CormorantGaramond}
-% \usepackage{charter}
-
-
 \pagestyle{fancy}
-\fancyhf{} % clear all header and footer fields
+\fancyhf{}
 \fancyfoot{}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
-
-% Adjust margins
-\addtolength{\oddsidemargin}{-0.5in}
-\addtolength{\evensidemargin}{-0.5in}
-\addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.5in}
-\addtolength{\textheight}{1.0in}
-
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.10in}
+\addtolength{\topmargin}{-0.62in}
+\addtolength{\textheight}{1.24in}
 \urlstyle{same}
-
 \raggedbottom
 \raggedright
 \setlength{\tabcolsep}{0in}
 
-% Sections formatting
-\titleformat{\section}{
-  \vspace{-4pt}\scshape\raggedright\large
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+\titleformat{\section}
+  {\vspace{-5pt}\scshape\raggedright\large}
+  {}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
 
-% Ensure that generate pdf is machine readable/ATS parsable
-\ifPDFTeX
-  \pdfgentounicode=1
-\fi
-
-%-------------------------
-% Custom commands
-\newcommand{\resumeItem}[1]{
-  \item\small{
-    {#1 \vspace{-2pt}}
-  }
-}
-
+\newcommand{\resumeItem}[1]{\item\small{#1}}
 \newcommand{\resumeSubheading}[4]{
   \vspace{-2pt}\item
-    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-      \textbf{#1} & #2 \\
-      \textit{\small#3} & \textit{\small #4} \\
-    \end{tabular*}\vspace{-7pt}
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small #3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-3pt}
 }
-
-\newcommand{\resumeSubSubheading}[2]{
-    \item
-    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \textit{\small#1} & \textit{\small #2} \\
-    \end{tabular*}\vspace{-7pt}
-}
-
 \newcommand{\resumeProjectHeading}[2]{
-    \item
-    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \small#1 & #2 \\
-    \end{tabular*}\vspace{-7pt}
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small #1 & #2 \\
+  \end{tabular*}\vspace{-3pt}
 }
-
-\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
-
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
-
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
-\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-4pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.20in,itemsep=0pt,topsep=4pt]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
-
-%-------------------------------------------
-%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
+\newcommand{\resumeEntryGap}{\vspace{5pt}}
 
 \begin{document}
 
-%----------HEADING----------
-% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
-%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
-% \end{tabular*}
-
 \begin{center}
-    \textbf{\Huge \scshape Jake Ryan} \\ \vspace{1pt}
-    \small 123-456-7890 $|$ \href{mailto:x@x.com}{\underline{jake@su.edu}} $|$ 
-    \href{https://linkedin.com/in/...}{\underline{linkedin.com/in/jake}} $|$
-    \href{https://github.com/...}{\underline{github.com/jake}}
+  \textbf{\Huge \scshape Ram Sharadrao Lanjekar} \\ \vspace{1pt}
+  \small Maharashtra, India $|$ +91 7507681103 $|$
+  \href{mailto:ramlanjekar2003@gmail.com}{\underline{Mail}} $|$
+  \href{https://www.linkedin.com/in/ram-sharadrao-lanjekar-37b779280/}{\underline{LinkedIn}} $|$
+  \href{https://github.com/ramlanjekar}{\underline{GitHub}}
 \end{center}
 
+\section{Professional Summary}
+\small{M.Tech student in AI/ML at IIT Kharagpur with experience in developing scalable ML pipelines, fine-tuning LLMs, and building agentic AI systems. Proven track record through internships, research, and top performances in national and global competitions.}
 
-%-----------EDUCATION-----------
 \section{Education}
-  \resumeSubHeadingListStart
-    \resumeSubheading
-      {Southwestern University}{Georgetown, TX}
-      {Bachelor of Arts in Computer Science, Minor in Business}{Aug. 2018 -- May 2021}
-    \resumeSubheading
-      {Blinn College}{Bryan, TX}
-      {Associate's in Liberal Arts}{Aug. 2014 -- May 2018}
-  \resumeSubHeadingListEnd
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {IIT Kharagpur}{2022 -- 2026}
+    {M.TECH Dual Degree in AI/ML $|$ CGPA: 8.13}{}
+\resumeSubHeadingListEnd
 
+\section{Internship}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Wells Fargo}{May '26 -- Jul '26}
+    {Quant Analyst Intern}{}
+  \resumeItemListStart
+    \resumeItem{Architected a multi-agent Val Agent converting MDDs to MVDs, cutting a 4-month process to 11 minutes at 90\% completion.}
+    \resumeItem{ValAgent tests agents across multiple facets including hallucination, data security, robustness \& performance.}
+    \resumeItem{Designed Meta-Skills, an agent-agnostic framework validating any agent via automated code onboarding and policy documents.}
+    \resumeItem{Reduced agent validation turnaround from 1 month to 15 minutes, achieving 100\% task completion.}
+  \resumeItemListEnd
 
-%-----------EXPERIENCE-----------
-\section{Experience}
-  \resumeSubHeadingListStart
+  \resumeEntryGap
+  \resumeSubheading
+    {Tech Mahindra, Team AGI}{May '25 -- Jul '25}
+    {Data Science Intern}{}
+  \resumeItemListStart
+    \resumeItem{Engineered a custom Genetic Algorithm that reduced search space by 99.75\%, sampling only 250 out of 100,000 programs.}
+    \resumeItem{Ranked top 15\% globally in the ARC-AGI competition via individual submission, enhancing the Compress ARC method.}
+    \resumeItem{Trained a VLM-LLM agentic system using reasoning strategies aligned with OpenAI o1 model's training approach.}
+    \resumeItem{Built a deepfake benchmarking pipeline using proprietary models for dataset generation \& SOTA model comparison.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
 
-    \resumeSubheading
-      {Undergraduate Research Assistant}{June 2020 -- Present}
-      {Texas A\&M University}{College Station, TX}
-      \resumeItemListStart
-        \resumeItem{Developed a REST API using FastAPI and PostgreSQL to store data from learning management systems}
-        \resumeItem{Developed a full-stack web application using Flask, React, PostgreSQL and Docker to analyze GitHub data}
-        \resumeItem{Explored ways to visualize GitHub collaboration in a classroom setting}
-      \resumeItemListEnd
-      
-% -----------Multiple Positions Heading-----------
-%    \resumeSubSubheading
-%     {Software Engineer I}{Oct 2014 - Sep 2016}
-%     \resumeItemListStart
-%        \resumeItem{Apache Beam}
-%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
-%     \resumeItemListEnd
-%    \resumeSubHeadingListEnd
-%-------------------------------------------
+\section{Project}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{Kaggle Grandmaster Agent $|$ Strategic Insight Nexus} $|$ \emph{\href{https://github.com/ramlanjekar/KaggleGrandMaster-LM}{Project link}}}{Feb '25 -- Apr '25}
+  \resumeItemListStart
+    \resumeItem{Developed a data pipeline, curating 100+ winning Kaggle solutions \& enriching them with Gemini-powered insights.}
+    \resumeItem{Fine-tuned a reasoning LLM using RLAF \& specialized techniques like QLoRA to generate Kaggle Grandmaster-level insights.}
+    \resumeItem{Established a cost-efficient AI chatbot on Google Cloud, utilizing FrugalGPT to achieve 90\% cost savings as a Kaggle mentor.}
+  \resumeItemListEnd
 
-    \resumeSubheading
-      {Information Technology Support Specialist}{Sep. 2018 -- Present}
-      {Southwestern University}{Georgetown, TX}
-      \resumeItemListStart
-        \resumeItem{Communicate with managers to set up campus computers used on campus}
-        \resumeItem{Assess and troubleshoot computer problems brought by students, faculty and staff}
-        \resumeItem{Maintain upkeep of computers, classroom equipment, and 200 printers across campus}
-    \resumeItemListEnd
+  \resumeEntryGap
+  \resumeProjectHeading
+    {\textbf{Vortex AI $|$ Autonomous Trading Lab} $|$ \emph{\href{https://github.com/ramlanjekar/Vortex-AI}{Project link}}}{Jan '25 -- Mar '25}
+  \resumeItemListStart
+    \resumeItem{Constructed a multi-agent trading platform with asynchronous bots simulating top investors on real-time market data.}
+    \resumeItem{Enabled AI models via MCP for dynamic, informed trading decisions \& robust data management with SQLite persistence.}
+    \resumeItem{Maximized reliability \& scalability via robust error handling, data caching, \& async scheduling for real-time UI insights.}
+  \resumeItemListEnd
 
-    \resumeSubheading
-      {Artificial Intelligence Research Assistant}{May 2019 -- July 2019}
-      {Southwestern University}{Georgetown, TX}
-      \resumeItemListStart
-        \resumeItem{Explored methods to generate video game dungeons based off of \emph{The Legend of Zelda}}
-        \resumeItem{Developed a game in Java to test the generated dungeons}
-        \resumeItem{Contributed 50K+ lines of code to an established codebase via Git}
-        \resumeItem{Conducted  a human subject study to determine which video game dungeon generation technique is enjoyable}
-        \resumeItem{Wrote an 8-page paper and gave multiple presentations on-campus}
-        \resumeItem{Presented virtually to the World Conference on Computational Intelligence}
-      \resumeItemListEnd
+  \resumeEntryGap
+  \resumeProjectHeading
+    {\textbf{SHAR-AI FWI $|$ GradCapital} $|$ \emph{\href{https://github.com/ramlanjekar/SHAR-AI-FWI}{Project link}}}{May '25 -- Jun '25}
+  \resumeItemListStart
+    \resumeItem{Orchestrated a deep learning architecture, combining the CAFormer \& ConvNeXt CNN models with a custom decoder.}
+    \resumeItem{Engineered a data pipeline to process 100GB+ seismic data with memory-mapped files \& physics-aware augmentation.}
+    \resumeItem{Boosted seismic data processing performance \& achieved 35\% accuracy gain, outperforming the OpenFWI base model.}
+  \resumeItemListEnd
 
-  \resumeSubHeadingListEnd
+  \resumeEntryGap
+  \resumeProjectHeading
+    {\textbf{SAFE: Selective Antibacterial Fine-tuning of GenAI models} $|$ \emph{\href{https://drive.google.com/drive/folders/1k9SftCREaltYc_NgGDHZB7ogT3PaZ3p-?usp=sharing}{Project link}}}{May '25 -- May '26}
+  \resumeItemListStart
+    \resumeItem{Engineered SAFE, combining a JT-VAE generative backbone with a Chemprop DMPNN classifier for antibiotic discovery.}
+    \resumeItem{Trained the DMPNN classifier on \textit{E. coli} activity data, achieving an AUC of 0.89 with zero false positives.}
+    \resumeItem{Screened 10,000 generated molecules via PAINS/Brenk filters \& Tanimoto thresholds, identifying 64 novel candidates.}
+    \resumeItem{Pre-trained a GPT-2 LoRA model on 1,400 $\beta$-lactam compounds, reaching a 60\% valid-novel generation rate.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
 
-
-%-----------PROJECTS-----------
-\section{Projects}
-    \resumeSubHeadingListStart
-      \resumeProjectHeading
-          {\textbf{Gitlytics} $|$ \emph{Python, Flask, React, PostgreSQL, Docker}}{June 2020 -- Present}
-          \resumeItemListStart
-            \resumeItem{Developed a full-stack web application using with Flask serving a REST API with React as the frontend}
-            \resumeItem{Implemented GitHub OAuth to get data from user’s repositories}
-            \resumeItem{Visualized GitHub data to show collaboration}
-            \resumeItem{Used Celery and Redis for asynchronous tasks}
-          \resumeItemListEnd
-      \resumeProjectHeading
-          {\textbf{Simple Paintball} $|$ \emph{Spigot API, Java, Maven, TravisCI, Git}}{May 2018 -- May 2020}
-          \resumeItemListStart
-            \resumeItem{Developed a Minecraft server plugin to entertain kids during free time for a previous job}
-            \resumeItem{Published plugin to websites gaining 2K+ downloads and an average 4.5/5-star review}
-            \resumeItem{Implemented continuous delivery using TravisCI to build the plugin upon new a release}
-            \resumeItem{Collaborated with Minecraft server administrators to suggest features and get feedback about the plugin}
-          \resumeItemListEnd
-    \resumeSubHeadingListEnd
-
-
-
-%
-%-----------PROGRAMMING SKILLS-----------
 \section{Technical Skills}
- \begin{itemize}[leftmargin=0.15in, label={}]
-    \small{\item{
-     \textbf{Languages}{: Java, Python, C/C++, SQL (Postgres), JavaScript, HTML/CSS, R} \\
-     \textbf{Frameworks}{: React, Node.js, Flask, JUnit, WordPress, Material-UI, FastAPI} \\
-     \textbf{Developer Tools}{: Git, Docker, TravisCI, Google Cloud Platform, VS Code, Visual Studio, PyCharm, IntelliJ, Eclipse} \\
-     \textbf{Libraries}{: pandas, NumPy, Matplotlib}
-    }}
- \end{itemize}
+\begin{itemize}[leftmargin=0.15in,label={}]
+  \small{\item{
+    \textbf{Programming \& Libraries}: Python, C++, Java, NumPy, Pandas, Matplotlib, Scikit-learn, PyTorch, PostgreSQL \\
+    \textbf{Machine Learning \& AI}: Supervised \& Unsupervised Learning, Deep Learning, Generative AI, Fine-tuning LLMs, NLP, QLoRA, Reinforcement Learning, Statistical Modeling \\
+    \textbf{AI Agent Frameworks \& Tools}: OpenAI Agent SDK, Crew AI, LangGraph, AutoGen, MCP, Multi-Agent Systems \\
+    \textbf{DevOps \& Tools}: Azure, Git, GitHub, Docker, MS Office, Canva
+  }}
+\end{itemize}\vspace{-6pt}
 
+\section{Coursework}
+\begin{itemize}[leftmargin=0.15in,label={}]
+  \small{\item{
+    \textbf{Core Subjects}: Probability and Statistics, Advanced Calculus, Linear Algebra, Numerical and Complex Analysis, Programming and Data Structures with Lab, Entrepreneurship Essentials, Consumer Happiness \& Well-being \\
+    \textbf{MOOCs}: Hands-on Approach to AI for Real-world Applications, The Complete Agentic AI Engineering Course (2025), Probability and Statistics for Machine Learning and Data Science -- DeepLearning.AI, PostgreSQL, Python
+  }}
+\end{itemize}
 
-%-------------------------------------------
 \end{document}
