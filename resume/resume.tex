@@ -81,10 +81,10 @@
     {Wells Fargo}{May '26 -- Jul '26}
     {Quant Analyst Intern}{}
   \resumeItemListStart
-    \resumeItem{Architected a multi-agent Val Agent converting MDDs to MVDs, cutting a 4-month process to 11 minutes at 90\% completion.}
-    \resumeItem{ValAgent tests agents across multiple facets including hallucination, data security, robustness \& performance.}
-    \resumeItem{Designed Meta-Skills, an agent-agnostic framework validating any agent via automated code onboarding and policy documents.}
-    \resumeItem{Reduced agent validation turnaround from 1 month to 15 minutes, achieving 100\% task completion.}
+    \resumeItem{Revamped a multi-agent Validation Agent to automate SR 11-7 MVD drafting, reducing a 2-week manual workflow to minutes.}
+    \resumeItem{Implemented preview-first parsing \& citation verification across 30+ embedded file types, eliminating false evidence-gap findings.}
+    \resumeItem{Calibrated contextual validation \& risk severity scoring, reducing redundant or false Model Risk Findings by approximately 50\%.}
+    \resumeItem{Contributed to early MetaSkills development for agent-agnostic evaluation across hallucination, performance, \& other metrics.}
   \resumeItemListEnd
 
   \resumeEntryGap
@@ -93,9 +93,19 @@
     {Data Science Intern}{}
   \resumeItemListStart
     \resumeItem{Engineered a custom Genetic Algorithm that reduced search space by 99.75\%, sampling only 250 out of 100,000 programs.}
-    \resumeItem{Ranked top 15\% globally in the ARC-AGI competition via individual submission, enhancing the Compress ARC method.}
-    \resumeItem{Trained a VLM-LLM agentic system using reasoning strategies aligned with OpenAI o1 model's training approach.}
+    \resumeItem{Ranked in the top 15\% globally in ARC-AGI through an individual submission on abstract visual reasoning \& program synthesis.}
     \resumeItem{Built a deepfake benchmarking pipeline using proprietary models for dataset generation \& SOTA model comparison.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Competition}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{Causal Retrieval \& Targeted Evidence Reasoning $|$ Inter-IIT Tech Meet --- Gold Medal}}{Nov '25 -- Dec '25}
+  \resumeItemListStart
+    \resumeItem{Engineered an agentic causal-RAG pipeline using multi-hop retrieval, reranking, span extraction, \& source-attributed reasoning.}
+    \resumeItem{Developed multi-agent causal-query generation using semantic clustering, specialist agents, LLM judging, \& human feedback.}
+    \resumeItem{Evaluated causal answers with five NLP/LLM metrics, improving LLM score 49.6--64.2 \& Causal Jaccard 30.15--49.75.}
   \resumeItemListEnd
 \resumeSubHeadingListEnd
 
@@ -104,9 +114,9 @@
   \resumeProjectHeading
     {\textbf{Kaggle Grandmaster Agent $|$ Strategic Insight Nexus} $|$ \emph{\href{https://github.com/ramlanjekar/KaggleGrandMaster-LM}{Project link}}}{Feb '25 -- Apr '25}
   \resumeItemListStart
-    \resumeItem{Developed a data pipeline, curating 100+ winning Kaggle solutions \& enriching them with Gemini-powered insights.}
-    \resumeItem{Fine-tuned a reasoning LLM using RLAF \& specialized techniques like QLoRA to generate Kaggle Grandmaster-level insights.}
-    \resumeItem{Established a cost-efficient AI chatbot on Google Cloud, utilizing FrugalGPT to achieve 90\% cost savings as a Kaggle mentor.}
+    \resumeItem{Built a domain-specific Kaggle mentor by fine-tuning a 4-bit Phi-4 Reasoning Plus model on winning competition solutions.}
+    \resumeItem{Automated Kaggle API data mining \& Gemini 2.0 Flash structuring across 1,000+ competition solutions.}
+    \resumeItem{Released the LoRA adapter on Hugging Face with reproducible inference \& evaluation workflows for competition guidance.}
   \resumeItemListEnd
 
   \resumeEntryGap
@@ -114,17 +124,8 @@
     {\textbf{Vortex AI $|$ Autonomous Trading Lab} $|$ \emph{\href{https://github.com/ramlanjekar/Vortex-AI}{Project link}}}{Jan '25 -- Mar '25}
   \resumeItemListStart
     \resumeItem{Constructed a multi-agent trading platform with asynchronous bots simulating top investors on real-time market data.}
-    \resumeItem{Enabled AI models via MCP for dynamic, informed trading decisions \& robust data management with SQLite persistence.}
+    \resumeItem{Enabled AI models via MCP for dynamic, informed trading decisions \& robust data management with SQLite memory.}
     \resumeItem{Maximized reliability \& scalability via robust error handling, data caching, \& async scheduling for real-time UI insights.}
-  \resumeItemListEnd
-
-  \resumeEntryGap
-  \resumeProjectHeading
-    {\textbf{SHAR-AI FWI $|$ GradCapital} $|$ \emph{\href{https://github.com/ramlanjekar/SHAR-AI-FWI}{Project link}}}{May '25 -- Jun '25}
-  \resumeItemListStart
-    \resumeItem{Orchestrated a deep learning architecture, combining the CAFormer \& ConvNeXt CNN models with a custom decoder.}
-    \resumeItem{Engineered a data pipeline to process 100GB+ seismic data with memory-mapped files \& physics-aware augmentation.}
-    \resumeItem{Boosted seismic data processing performance \& achieved 35\% accuracy gain, outperforming the OpenFWI base model.}
   \resumeItemListEnd
 
   \resumeEntryGap
@@ -133,8 +134,7 @@
   \resumeItemListStart
     \resumeItem{Engineered SAFE, combining a JT-VAE generative backbone with a Chemprop DMPNN classifier for antibiotic discovery.}
     \resumeItem{Trained the DMPNN classifier on \textit{E. coli} activity data, achieving an AUC of 0.89 with zero false positives.}
-    \resumeItem{Screened 10,000 generated molecules via PAINS/Brenk filters \& Tanimoto thresholds, identifying 64 novel candidates.}
-    \resumeItem{Pre-trained a GPT-2 LoRA model on 1,400 $\beta$-lactam compounds, reaching a 60\% valid-novel generation rate.}
+    \resumeItem{Automated PAINS/Brenk \& similarity screening across 10,000 molecules, narrowing the set to 64 novel candidates.}
   \resumeItemListEnd
 \resumeSubHeadingListEnd
 
@@ -143,17 +143,9 @@
   \small{\item{
     \textbf{Programming \& Libraries}: Python, C++, Java, NumPy, Pandas, Matplotlib, Scikit-learn, PyTorch, PostgreSQL \\
     \textbf{Machine Learning \& AI}: Supervised \& Unsupervised Learning, Deep Learning, Generative AI, Fine-tuning LLMs, NLP, QLoRA, Reinforcement Learning, Statistical Modeling \\
-    \textbf{AI Agent Frameworks \& Tools}: OpenAI Agent SDK, Crew AI, LangGraph, AutoGen, MCP, Multi-Agent Systems \\
-    \textbf{DevOps \& Tools}: Azure, Git, GitHub, Docker, MS Office, Canva
+    \textbf{AI Agent Frameworks \& Tools}: OpenAI Agent SDK, Google ADK, LangGraph, MCP, Multi-Agent Systems \\
+    \textbf{DevOps \& Tools}: Git, GitHub, Docker
   }}
 \end{itemize}\vspace{-6pt}
-
-\section{Coursework}
-\begin{itemize}[leftmargin=0.15in,label={}]
-  \small{\item{
-    \textbf{Core Subjects}: Probability and Statistics, Advanced Calculus, Linear Algebra, Numerical and Complex Analysis, Programming and Data Structures with Lab, Entrepreneurship Essentials, Consumer Happiness \& Well-being \\
-    \textbf{MOOCs}: Hands-on Approach to AI for Real-world Applications, The Complete Agentic AI Engineering Course (2025), Probability and Statistics for Machine Learning and Data Science -- DeepLearning.AI, PostgreSQL, Python
-  }}
-\end{itemize}
 
 \end{document}

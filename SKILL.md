@@ -22,11 +22,17 @@ Read [references/action-verbs.md](references/action-verbs.md) before writing or 
 ## Evidence and bullets
 
 - Preserve facts. Never invent metrics, scope, technologies, rankings, ownership, or impact.
+- Calibrate ownership precisely: use verbs such as `built` or `architected` only for work the candidate owned; use `revamped`, `contributed`, or a specific implemented component for inherited or collaborative systems.
+- Treat the user's latest factual correction as authoritative over earlier drafts, and remove superseded claims rather than blending conflicting versions.
 - Quantify only from supplied evidence. Keep claims qualitative when no defensible metric exists.
+- Compare like-for-like outcomes. When evidence contrasts manual effort or turnaround with automated execution time, label each clearly and avoid implying that system runtime includes human review or approval.
 - Tailor emphasis to a supplied role or job description while keeping claims truthful.
+- Prioritize demonstrated business, product, user, or engineering outcomes; use technical details to explain how the result was achieved.
+- Do not treat a list of tools or implementation steps as impact. When evidence permits, state the improved speed, quality, reliability, scale, coverage, or decision enabled.
 - Each internship and project has 2–4 bullets unless explicitly overridden.
 - Start each completed-work bullet with a precise past-tense action verb and make it exactly one visual line in the final PDF.
 - Prefer `Action + what + how/why + supported result`; keep bullets in an entry visually similar in length and minimize repeated opening verbs.
+- Separate the candidate's contribution from the broader team's system or result; include team-level impact only when the supplied evidence supports a clear connection.
 - Tighten wording before changing typography or margins. Never delete technical substance or change meaning merely to prevent wrapping.
 
 ## Update workflow
@@ -57,4 +63,3 @@ When content does not fit: remove redundancy, compress low-relevance content, no
 - [ ] ATS text is selectable, extractable, and follows a sensible order with standard headings.
 - [ ] Links and contact details render correctly.
 - [ ] The delivered canonical files correspond exactly to the visually inspected build.
-
